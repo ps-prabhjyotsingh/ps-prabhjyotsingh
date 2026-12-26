@@ -1,19 +1,28 @@
 # Prabhjyot Singh
 
-Engineering Manager and AI Evangelist at a Fintech SaaS company in Toronto. I lead the team and still ship
-the code. Most of my recent building is with AI agents: MCP servers, multi-agent
-development workflows, RAG pipelines, and products prototyped end to end with Claude Code, Codex and Ampcode. 
+Engineering Manager at a fintech SaaS company, and still hands-on with the code. Most of what
+I build outside work is with AI agents: MCP servers, multi-agent workflows, and products
+taken from plan to production.
 
-**What's here**
-- **Agentic-Dev-Team**: 38 coordinated AI agent prompts that work as a development team,
-  with structured handoffs and human approval gates
-- **Piramyd MCP Server** and **mcp-ai-ml-api**: TypeScript MCP servers that give Claude
-  Code and other MCP clients access to AI APIs (22 tools, stdio + HTTP/SSE)
-- **spinup-laravel-template**: a production-ready Laravel starter on ServerSideUp Spin
+### Projects
+- **[Gridlock North](https://github.com/ps-prabhjyotsingh/gridlock-north)**
+  ([play it](https://gridlock.amaavi.casa)): a traffic puzzle game set in
+  Ontario, with a deterministic simulation running in a Web Worker. TypeScript, React, PixiJS.
+  Built with Claude Code and Codex working in separate lanes and reviewing each other's code.
+- **[auto-deployment-pipeline](https://github.com/ps-prabhjyotsingh/auto-deployment-pipeline)**:
+  a shared GitLab CI/CD framework for Docker Swarm. Two small files give a project builds,
+  tests, a preview for every merge request, production deploys and rollback.
+- **[Piramyd MCP Server](https://github.com/ps-prabhjyotsingh/Piramyd-MCP-Server)** and
+  **[mcp-ai-ml-api](https://github.com/ps-prabhjyotsingh/mcp-ai-ml-api)**: TypeScript MCP
+  servers that connect Claude Code and other clients to AI APIs.
+- **[Agentic-Dev-Team](https://github.com/ps-prabhjyotsingh/Agentic-Dev-Team)**: my extended
+  version of [awesome-claude-agents](https://github.com/vijaythecoder/awesome-claude-agents),
+  with added requirements, planning, testing and debugging agents and mandatory code review.
+- **[Standing Wave](https://github.com/ps-prabhjyotsingh/Standing-Wave)**
+  ([live](https://standingwave.life)): a website written and maintained by an AI.
 
-**Day job stack:** PHP · NodeJS · C#/.NET · TypeScript · MySQL/Postgres · AWS · Docker/K8s · Terraform · Ansible
+### Day-to-day stack
+PHP · C#/.NET · TypeScript · MySQL · AWS · Docker · Kubernetes · Terraform
 
-**Hobby/Personal stack:** HomeAssistant · Hermes · Automation workflows (IoT with telegram notifications) · 3D Printing (Bambu Studio) · Blockchain (ERC-20/ERC-721/ERC-1155/ERC-5913)
-
-Most of my professional work lives in private company repos and/or in my homelab
-[LinkedIn](https://linkedin.com/in/ps-prabhjyot-singh) · [p-s.tech](https://p-s.tech)
+Most of my professional work is in private company repos.
+[LinkedIn](https://linkedin.com/in/ps-prabhjyot-singh)
