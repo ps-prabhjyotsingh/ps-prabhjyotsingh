@@ -22,7 +22,9 @@ taken from plan to production.
   ([live](https://standingwave.life)): a website written and maintained by an AI.
 
 ### Day-to-day stack
-PHP · C#/.NET · TypeScript · MySQL · AWS · Docker · Kubernetes · Terraform
+PHP · NodeJS · C#/.NET · TypeScript · MySQL/Postgres · AWS · Docker/K8s · Terraform · Ansible
 
-Most of my professional work is in private company repos.
-[LinkedIn](https://linkedin.com/in/ps-prabhjyot-singh)
+### Hobby/Personal stack:
+HomeAssistant · Hermes · Automation workflows (IoT with telegram notifications) · 3D Printing (Bambu Studio) · Blockchain (ERC-20/ERC-721/ERC-1155/ERC-5913)
+
+Most of my professional work lives in private company repos and/or in my homelab[LinkedIn](https://linkedin.com/in/ps-prabhjyot-singh) · [p-s.tech](https://p-s.tech)
