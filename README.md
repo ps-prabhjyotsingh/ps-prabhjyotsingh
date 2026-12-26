@@ -1,16 +1,19 @@
-## Hi there 👋
+# Prabhjyot Singh
 
-<!--
-**ps-prabhjyotsingh/ps-prabhjyotsingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering Manager and AI Evangelist at a Fintech SaaS company in Toronto. I lead the team and still ship
+the code. Most of my recent building is with AI agents: MCP servers, multi-agent
+development workflows, RAG pipelines, and products prototyped end to end with Claude Code, Codex and Ampcode. 
 
-Here are some ideas to get you started:
+**What's here**
+- **Agentic-Dev-Team**: 38 coordinated AI agent prompts that work as a development team,
+  with structured handoffs and human approval gates
+- **Piramyd MCP Server** and **mcp-ai-ml-api**: TypeScript MCP servers that give Claude
+  Code and other MCP clients access to AI APIs (22 tools, stdio + HTTP/SSE)
+- **spinup-laravel-template**: a production-ready Laravel starter on ServerSideUp Spin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Day job stack:** PHP · NodeJS · C#/.NET · TypeScript · MySQL/Postgres · AWS · Docker/K8s · Terraform · Ansible
+
+**Hobby/Personal stack:** HomeAssistant · Hermes · Automation workflows (IoT with telegram notifications) · 3D Printing (Bambu Studio) · Blockchain (ERC-20/ERC-721/ERC-1155/ERC-5913)
+
+Most of my professional work lives in private company repos and/or in my homelab
+[LinkedIn](https://linkedin.com/in/ps-prabhjyot-singh) · [p-s.tech](https://p-s.tech)
